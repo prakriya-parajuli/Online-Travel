@@ -27,7 +27,7 @@ app.use('/assets', express.static('assets'));
 const connection = mysql.createConnection({
   host: 'localhost',
   user: 'root',
-  password: 'root',
+  password: 'prakriya0415$&',
   database: 'travel_marketplace'
 });
 
